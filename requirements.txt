@@ -3,6 +3,7 @@ transformers>=4.40.0
 datasets
 accelerate
 huggingface_hub
+python-dotenv  # 用于从 .env 文件加载环境变量
 pillow
 numpy
 opencv-python  # For video processing
