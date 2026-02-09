@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "run_lvb_val_qwen3vl_vllm (整体入口调试)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/script/run_lvb_val_qwen3vl_vllm.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "--data_root", "LongVideoBench",
+                "--out", "outputs/test_vllm.json",
+                "--limit", "1"
+            ],
+            "justMyCode": false
+        }
+    ]
+}

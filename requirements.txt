@@ -1,0 +1,17 @@
+torch>=2.0.0
+transformers>=4.40.0
+datasets
+accelerate
+huggingface_hub
+pillow
+numpy
+opencv-python  # For video processing
+open-clip-torch  # Alternative to original CLIP
+ftfy
+regex
+tqdm
+sentence-transformers
+faiss-cpu
+moviepy
+decord
+gradio  # For potential demo

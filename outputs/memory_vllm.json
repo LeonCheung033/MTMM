@@ -1,0 +1,58 @@
+[
+  {
+    "qid": "86CxyhFV9MI_0",
+    "video": "videos/86CxyhFV9MI.mp4",
+    "pred": "B",
+    "pred_text": "B",
+    "gt": "B",
+    "num_options": 4,
+    "memory_trace": {
+      "queried_video": "86CxyhFV9MI",
+      "retrieved_memories": [
+        {
+          "id": "86CxyhFV9MI_003",
+          "timestamp": 71.3087375,
+          "start_time": 71.3087375,
+          "end_time": 95.07831666666667,
+          "relevance": 0.7,
+          "content_preview": "Video segment (71.3s-95.1s): Content covering temporal interval"
+        },
+        {
+          "id": "86CxyhFV9MI_007",
+          "timestamp": 166.38705416666667,
+          "start_time": 166.38705416666667,
+          "end_time": 190.15663333333333,
+          "relevance": 0.7,
+          "content_preview": "Video segment (166.4s-190.2s): Content covering temporal interval"
+        },
+        {
+          "id": "86CxyhFV9MI_005",
+          "timestamp": 118.84789583333333,
+          "start_time": 118.84789583333333,
+          "end_time": 142.617475,
+          "relevance": 0.7,
+          "content_preview": "Video segment (118.8s-142.6s): Content covering temporal interval"
+        },
+        {
+          "id": "86CxyhFV9MI_000",
+          "timestamp": 0.0,
+          "start_time": 0.0,
+          "end_time": 23.769579166666666,
+          "relevance": 0.7,
+          "content_preview": "Video segment (0.0s-23.8s): Content covering temporal interval"
+        },
+        {
+          "id": "86CxyhFV9MI_001",
+          "timestamp": 23.769579166666666,
+          "start_time": 23.769579166666666,
+          "end_time": 47.53915833333333,
+          "relevance": 0.7,
+          "content_preview": "Video segment (23.8s-47.5s): Content covering temporal interval"
+        }
+      ],
+      "total_memory_items": 8,
+      "current_capacity": 100,
+      "compression_triggered": false
+    }
+  }
+]
